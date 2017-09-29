@@ -1,4 +1,4 @@
-#Use pattern Core to make simple IOC
+## Use pattern Core to make simple IOC
 
 We have this code for example :
 
