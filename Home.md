@@ -8,8 +8,8 @@ Beta package are publish in [https://www.myget.org/F/swoog/api/v3/index.json]
 
 ## How to Start with IOC
 
-- [Use pattern Core to make simple IOC](Ioc.md)
-- [Create your own factory](Factory.md)
+- [Use pattern Core to make simple IOC](Ioc)
+- [Create your own factory](Factory)
 
 ## Pattern.Core.Interfaces
 This package contains a very simple abstraction of an injector.
