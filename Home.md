@@ -13,23 +13,18 @@ Beta package are publish in [https://www.myget.org/F/swoog/api/v3/index.json]
 - [Create your own factory](Factory)
 - [Use module](Module)
 
-## Pattern.Core.Interfaces
-This package contains a very simple abstraction of an injector.
+## Packages descriptions
+- Pattern.Core.Interfaces : *This package contains a very simple abstraction of an injector.*
 
-#### Pattern.Core
-This package is a very simple implementation of IOC.
+- Pattern.Core : *This package is a very simple implementation of IOC.*
 
-#### Pattern.Core.Ninject
-This package use Pattern mapped on Ninject framework.
+- Pattern.Core.Ninject : *This package use Pattern mapped on Ninject framework.*
 
-## Pattern.Config
-This package is a fluent configurator for pattern.
+- Pattern.Config : *This package is a fluent configurator for pattern.*
 
-## Pattern.Logging
-This package define an interface to implement for abstract error logging in your application.
+- Pattern.Logging : *This package define an interface to implement for abstract error logging in your application.*
 
-## Pattern.Mapper
-This package contains tools to make mapping between two POCO. Used example  
+- Pattern.Mapper : *This package contains tools to make mapping between two POCO.*
 
-##### Pattern.Logging.log4net
-This package abstract use log4net througth the kernel abstraction in Pattern.Core.Interfaces.
+- Pattern.Logging : *This package contains a logger interface to abstract loggin injection*
+- Pattern.Logging.log4net : *This package abstract use or log4net.*
