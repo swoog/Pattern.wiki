@@ -11,6 +11,7 @@ Beta package are publish in [https://www.myget.org/F/swoog/api/v3/index.json]
 - [Use pattern Core to make simple IOC](Ioc)
 - [Scope binding](Scope)
 - [Create your own factory](Factory)
+- [Use module](Module)
 
 ## Pattern.Core.Interfaces
 This package contains a very simple abstraction of an injector.

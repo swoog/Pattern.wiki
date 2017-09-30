@@ -35,6 +35,11 @@ public class Car
 
 Add **Pattern.Core** and **Pattern.Config** nuget packages to the project.
 
+```PowerShell
+Install-Package Pattern.Core
+Install-Package Pattern.Config
+```
+
 To make injection works you must to declare a context like this :
 
 ```csharp
